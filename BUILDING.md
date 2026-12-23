@@ -16,6 +16,7 @@ The first command draws the skin into `skins/`, the second one builds the plugin
 |---|---|
 | `src/` | The plugin (`VintageGames.cpp`) and one header with the rules of each game |
 | `art/` | Python scripts that draw the skin. `art/devices/` and `art/factory/` hold pictures calculated with `panels.cpp` and `factory.cpp` (small path tracers); `panels_render.py` and `factory_render.py` make them again |
+| `art/manual/` | Texts and script of the PDF manuals |
 | `Content/` | The music of Coast Run, made by `art/music.py` |
 | `test/` | A test for each game, and `preview_game.py`, which draws a page on the PC |
 | `browser_images/` | The tile of the Sounds page, made by `art/arcade_tile.py` |

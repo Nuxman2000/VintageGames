@@ -6,6 +6,8 @@ Six games in an instrument plugin for Akai MPC standalone, by Nuxman.
 
 **Download:** [latest release](https://github.com/Nuxman2000/VintageGames/releases/latest)
 
+**Illustrated manual:** [English (PDF)](Vintage%20Games%20Manual.pdf) · [Deutsch (PDF)](Vintage%20Games%20Anleitung.pdf)
+
 So you've played music all day and made some sick beats, but you need a break? How about a little game from the past?
 
 **Welcome to Vintage Games!** The plugin to get away from your daily grind, to relax and get creative again.
@@ -155,7 +157,7 @@ A drive along the sea against the clock. Three landscapes in coarse pixels: coas
 
 Coloured pads roll down four conveyor belts, one at a time. You catch them with a sled that carries three stacks.
 
-- **Moving the sled:** Q-Link 1 (Sled), the touch strip (mode Pitch Bend), the mod wheel or a finger that drags sideways on the field. The sled has six places: every stack
+- **Moving the sled:** the bottom Q-Link of the first column (Sled), the touch strip (mode Pitch Bend), the mod wheel or a finger that drags sideways on the field. The sled has six places: every stack
   can be brought under every belt, and the sled can get out of the way of every pad.
 - **NEXT:** the window at the upper left shows the colour of the pad that comes next (not on which belt).
 - **Any pad** starts the game. In the game it moves every stack one place to the right; the right one comes in again at the left.
