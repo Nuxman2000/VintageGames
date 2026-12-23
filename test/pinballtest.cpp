@@ -1,0 +1,77 @@
+// Start page and pinball through the VST interface. An argument is the start of file names for preview values.
+#include "VintageGames.cpp"
+#include <cstring>
+struct VintageGamesView : VintageGames { using VintageGames::tilted; using VintageGames::puckAt; };
+static long calls = 0; static float shown[kNumParams]; static VstTimeInfo clockInfo{};
+static VstIntPtr host(AEffect*, VstInt32 op, VstInt32 i, VstIntPtr, void*, float v) { if (op == audioMasterVersion) return 2400; if (op == audioMasterAutomate) { ++calls; shown[i] = v; } if (op == audioMasterGetTime) return (VstIntPtr)&clockInfo; return 0; }
+static_assert(kPage == 403 && kKnob0 == 404 && kPiBest == 420 && kPiScore == 429 && kPiLane0 == 438 && kPiBumper0 == 445 && kPiDisc == 452 && kPiTape == 460 && kPiBall0 == 464 && kPiHigh0 == 470 && kPiRow0 == 477 && kMusic == 480 && kPiStyle == 481 && kPiTrack0 == 483 && kPiMagnet0 == 489 && kPiVibe0 == 491 && kPiLook0 == 497 && kPiReel == 500 && kPiMeter0 == 501 && kPiParty == 507 && kPiBonus == 508 && kPiSmoke == 509 && kNumPiMessages == 9 && kNumPiTexts == 39, "change art/pinball_skin.py too");
+static int fails = 0;
+#define CHECK(c, ...) do { bool ok_ = (c); if (!ok_) ++fails; std::printf("%s ", ok_ ? "PASS" : "FAIL"); std::printf(__VA_ARGS__); std::printf("\n"); } while (0)
+int main(int argc, char** argv) {
+    AEffect* e = VSTPluginMain(host); const int B = 64; std::vector<float> l(B), r(B); float* out[2] = { l.data(), r.data() }; clockInfo.tempo = 120;
+    e->dispatcher(e, effSetSampleRate, 0, 0, nullptr, 44100.0f); e->dispatcher(e, effMainsChanged, 0, 1, nullptr, 0);
+    double peak = 0, energy = 0; long blockMax = 0;
+    auto run = [&](double sec) { for (long k = 0; k < std::max(1L, (long)(sec * 44100 / B)); ++k) { long c = calls; e->processReplacing(e, nullptr, out, B); blockMax = std::max(blockMax, calls - c); for (int i = 0; i < B; ++i) { peak = std::fmax(peak, std::fabs(l[i])); energy += l[i] * l[i]; } } };
+    auto P = [&](int i) { return e->getParameter(e, i); }; auto set = [&](int i, float v) { e->setParameter(e, i, v); }; auto plain = [&](int i, int max) { return (int)std::lround(P(i) * max); };
+    auto note = [&](int n, bool on) { VstMidiEvent m{}; m.type = kVstMidiType; m.byteSize = sizeof m; m.midiData[0] = (char)(on ? 0x90 : 0x80); m.midiData[1] = (char)n; m.midiData[2] = 100; VstEvents ev{}; ev.numEvents = 1; ev.events[0] = (VstEvent*)&m; e->dispatcher(e, effProcessEvents, 0, 0, &ev, 0); };
+    auto page = [&] { return plain(kPage, 6); }; auto msg = [&] { return plain(kPiMessage, kNumPiMessages - 1); }; auto game = [&] { return plain(kGame, 5); }; auto dots = [&] { return plain(kPiDots, kNumPiTexts - 1); };
+    auto dump = [&](const char* n) { if (argc < 2) return; FILE* f = std::fopen((std::string(argv[1]) + n + ".txt").c_str(), "w"); if (!f) return; for (int i = 0; i < kNumParams; ++i) std::fprintf(f, "%.6f\n", P(i)); std::fclose(f); };
+    auto text = [&](int i) { char t[64] = {}; e->dispatcher(e, effGetParamDisplay, i, 0, t, 0); return std::string(t); };
+    // --- start page
+    run(1); CHECK(page() == 0, "opens with the start page"); dump("pmenu"); long c0 = calls; run(2); CHECK(calls == c0, "and is quiet (%ld)", calls - c0);
+    bool right = true; for (int p = 1; p <= 6; ++p) { set(kPage, p / 6.0f); run(0.1); if (page() != p || game() != p - 1) right = false; set(kPage, 0); run(0.1); if (page() != 0) right = false; } CHECK(right, "every tile opens its game, MENU goes back"); set(kGame, 3 / 5.0f); set(kPage, 4 / 6.0f); { std::vector<char> old; char* data = nullptr; const VstIntPtr size = e->dispatcher(e, effGetChunk, 0, 0, &data, 0); old.assign(data, data + size); e->dispatcher(e, effSetChunk, 0, (VstIntPtr)old.size(), old.data(), 0); run(1); } CHECK(page() == 4 && game() == 3 && P(kBeRun) == 0, "a project saved in Pentathlon opens Beat Belt, stopped");
+    set(kPage, 1 / 6.0f); run(0.1); CHECK(P(kMessage) == 0.2f, "Scope Tennis is ready at once"); { float a = P(kShowLeft); set(kKnob0 + 12, 0.9f); run(0.1); CHECK(std::fabs(P(kLeft) - 0.9f) < 0.01f && P(kShowLeft) < a, "Q-Link 13 moves the left paddle"); a = P(kShowLeft); set(kKnob0, 0.1f); run(0.1); CHECK(std::fabs(P(kRight) - 0.1f) < 0.01f && P(kShowLeft) > a && std::fabs(P(kKnob0 + 12) - 0.1f) < 0.01f, "one player: Q-Link 1 moves it, too, and Q-Link 13 goes along"); }
+    set(kLeft, 0.3f); run(0.2); CHECK(std::fabs(P(kKnob0 + 12) - 0.1f) < 0.01f, "paddle moved by finger: the Q-Link waits"); run(0.5); CHECK(std::fabs(P(kKnob0 + 12) - 0.3f) < 0.01f, "then it follows");
+    set(kKnob0 + 8, 1.0f); run(0.1); CHECK(P(kPlayers) == 1, "Q-Link 9 chooses the players"); set(kKnob0 + 8, 0.0f); run(0.1); { bool own = true; float v = 0.2f; for (int i = 0; i < 40; ++i) { v += 0.01f; set(kKnob0 + 12, v); run(0.02); if (P(kKnob0 + 12) != v) own = false; } CHECK(own, "a Q-Link is never written while it is turned"); }
+    note(40, true); note(40, false); run(0.5); CHECK(P(kRun) == 1, "a pad starts Scope Tennis"); set(kPage, 0); run(0.1); CHECK(P(kRun) == 0 && page() == 0, "MENU pauses the game"); run(0.3); note(40, true); run(0.1); CHECK(P(kRun) == 1 && page() == 1, "a pad goes back into the game"); note(40, false);
+    set(kPage, 3 / 6.0f); run(0.1); CHECK(P(kRun) == 0 && game() == 2, "another tile: Scope Tennis stops"); set(kKnob0, 0.8f); run(0.3); CHECK(std::fabs(P(kRaSteer) - 0.8f) < 0.01f, "Q-Link 1 is the steering wheel (%.2f, car at %.2f)", P(kRaSteer), P(kRaX));
+    set(kPage, 5 / 6.0f); run(0.2); set(kDuAsk0, 1); run(0.1); set(kKnob0 + 15, 0.7f); run(0.1); CHECK(plain(kDuSource0, kNumSources - 1) == 4, "Break Beat Box Duo: player 1 takes the Q-Link that moves (%d)", plain(kDuSource0, kNumSources - 1));
+    set(kPage, 2 / 6.0f); run(0.2); set(kKnob0, 0.7f); run(0.1); CHECK(std::fabs(P(kBoPaddle) - 0.7f) < 0.01f, "Q-Link 1 moves the Break Beat Box paddle");
+    for (int p = 1; p <= 6; ++p) { set(kPage, p / 6.0f); run(0.2); const int q = p == 5 ? 1 : (p == 1 ? 1 : 12); set(kKnob0 + q, 0.3f + 0.05f * p); run(0.1); CHECK(std::fabs(P(kVolume) - 0.3f - 0.05f * p) < 0.01f, "volume on the Q-Links of page %d", p); }
+    set(kPage, 0); run(0.3); energy = 0; set(kKnob0 + 12, 0.7f); run(0.3); CHECK(P(kVolume) == 0.7f && energy > 0.01, "start page: volume, and a beep to hear it");
+    e->dispatcher(e, effSetProgram, 0, 6, nullptr, 0); run(1); CHECK(page() == 5 && game() == 4, "a program opens its game");
+    // --- pinball: pads
+    set(kPage, 1); run(0.2); CHECK(msg() == kPiGo && dots() == 0, "pinball waits"); dump("pwait"); note(60, true); note(60, false); run(0.1); CHECK(msg() == kPiLearn1, "first pad: asks for the pads"); dump("plearn"); const int L = 37, R = 40, A = 38;
+    note(L, true); note(L, false); run(0.1); note(L, true); run(0.1); CHECK(msg() == kPiLearn1 + 1, "the same pad twice does not count"); note(A, true); note(R, true); note(R, false); note(A, false); run(0.1); CHECK(P(kPiRun) == 1 && msg() == kPiNone, "three pads, and it starts"); run(0.2); CHECK(dots() == kTextPull, "tells how to shoot");
+    note(L, true); run(0.1); CHECK(P(kPiFlip0) == 1 && P(kPiFlip0 + 1) == 0 && P(kPiPad0) == 1, "left flipper up"); note(L, false); note(R, true); run(0.15); CHECK(P(kPiFlip0) == 0 && P(kPiFlip0 + 1) == 1, "right flipper up"); note(R, false);
+    note(A, true); run(0.6); CHECK(plain(kPiPlunger, 8) >= 5, "plunger is pulled"); dump("ppull"); note(A, false); run(0.7); CHECK(P(kPiBall0 + 1) > 0.5f, "the ball flies");
+    // --- where the balls are: from the screen back to the plan of the table
+    struct Seen { bool on, up; float x, y; }; auto look = [&](int i) { return plain(kPiLook0 + i, 8); };
+    auto see = [&](int i) { using namespace pinball; Seen s; s.on = look(i) > 0; s.up = look(i) > kBallSizes; const float X = 16 + P(kPiBall0 + 2 * i) * (kFieldW - 32), Y = 16 + (1 - P(kPiBall0 + 2 * i + 1)) * (kFieldH - 32); float lo = 0, hi = kFieldH, px, py, z = 1; for (int k = 0; k < 24; ++k) { s.y = (lo + hi) / 2; z = VintageGamesView::tilted(0, s.y, px, py); (py - (s.up ? 13 : 4) * z < Y ? lo : hi) = s.y; } s.x = kFieldW / 2 + (X - kFieldW / 2) / z; return s; };
+    { VintageGamesView v; float x, y; const float s = v.tilted(pinball::kPlungerX, pinball::kPlungerY, x, y); (void)s; float lx, ly, rx; v.tilted(704, pinball::kPlungerY, lx, ly); v.tilted(738, pinball::kPlungerY, rx, ly); const float drawn = 16 + v.puckAt(x, pinball::kFieldW) * (pinball::kFieldW - 32); CHECK(std::fabs(drawn - (lx + rx) / 2) < 0.6f, "the waiting ball lies in the middle of its lane: %.1f between %.1f and %.1f", drawn, lx, rx); }
+    // --- a robot plays with the pads and sees only what is on the screen
+    calls = 0; blockMax = 0; peak = 0; std::fill(shown, shown + kNumParams, 0.0f); double sec = 0; bool synced = true, one = true; int seen = 0, best = 0, bumpers = 0, layers = 0; bool dumped[8] = {}; double hold[2] = {}; long multi = 0, high = 0; bool pulling = false; double pull = 0; long worst = 0, in = 0, mark = 0; int games = 0; float lastY[3] = {};
+    uint32_t rnd = 7; auto random = [&] { rnd = rnd * 1664525u + 1013904223u; return (rnd >> 8) / 16777216.0; };
+    while (sec < 420 && games < 4) {
+        if (P(kPiRun) != 1) { ++games; best = std::max(best, plain(kPiScore, 9999990)); if (games == 1) { run(0.3); CHECK(msg() == kPiOver, "GAME OVER"); dump("pover"); } run(1.5); if (games >= 4) break; note(L, true); note(L, false); run(0.1); }
+        if (dots() == kTextPull && !pulling) { note(A, true); pulling = true; pull = 0.2 + 0.7 * random(); } if (pulling && (pull -= 0.01) < 0) { note(A, false); pulling = false; }
+        int balls = 0; for (int i = 0; i < 3; ++i) { const Seen b = see(i); const float x = b.x, y = b.y; const bool up = b.up, on = b.on && !up; if (x < 0 || x > 748) one = false; balls += on || up; high += up;
+            if (up && !dumped[1]) { dumped[1] = true; dump("pramp"); }
+            // the robot strikes with any of the five flippers when a ball that comes down is on it
+            if (on && x < 700 && y >= lastY[i] - 1) for (int q = 0; q < pinball::kNumFlips; ++q) { const pinball::Flip& p = pinball::kFlips[q]; const int s = p.side; const float u = (s ? p.x - x : x - p.x) / p.length, level = p.y + u * p.length * std::sin(p.down); if (hold[s] <= 0 && y > level - 32 && y < level + 8 && u > 0.25 + 0.6 * random() && u < 1.05f) { note(s ? R : L, true); hold[s] = 0.2; } } lastY[i] = y; }
+        for (int s = 0; s < 2; ++s) if (hold[s] > 0 && (hold[s] -= 0.01) <= 0) note(s ? R : L, false);
+        if (balls == 3) { ++multi; if (!dumped[2] && multi > 100) { dumped[2] = true; dump("pmulti"); } }
+        for (int i = 0; i < 3; ++i) { const int b = plain(kPiBumper0 + i, 5); seen |= 1 << b; if (b == 1) ++bumpers; if (b == 2 && plain(kPiTrack0 + 2, 5) >= 1 && !dumped[0]) { dumped[0] = true; dump("pplay"); } }
+        if (argc > 2 && sec >= 6 && sec < 13 && in % 7 == 0) { char n[16]; std::snprintf(n, sizeof n, "film%03ld", in / 7); dump(n); }
+        run(0.01); sec += 0.01; in += 1; if (in % 100 == 0) { worst = std::max(worst, calls - mark); mark = calls; }
+        { int l = 0; for (int i = 0; i < 6; ++i) l += plain(kPiTrack0 + i, 5) == 2; layers = std::max(layers, l); }
+        for (int i = kPage; i < kNumParams; ++i) if (shown[i] != 0 && shown[i] != P(i)) synced = false;
+    }
+    std::printf("INFO %.0f s, %d games, best %d, three balls for %.0f s, on ramps %.0f s, %.0f messages a second (worst second %ld), at most %ld in one block, peak %.2f\n", sec, games, best, multi / 100.0, high / 100.0, calls / sec, worst, blockMax, peak);
+    CHECK(one, "every ball is on the table"); CHECK(synced, "the host knows every value"); CHECK((seen & 62) == 62 && bumpers > 20, "bumpers show all pictures of a hit"); CHECK(high > 50, "ramps are reached"); CHECK(layers >= 3, "the track grows: up to %d layers", layers); CHECK(peak > 0.05 && peak < 0.99, "sounds heard, no clipping"); CHECK(worst < 330, "not too many messages");
+    const std::string b = text(kPiBest); CHECK(b.size() > 5 && b.find(' ') != std::string::npos, "best score shown as %s", b.c_str());
+    // --- beat, pause, own music
+    if (P(kPiRun) == 1) { set(kPiRun, 0); run(0.2); } else { run(1.5); note(L, true); note(L, false); run(0.3); set(kPiRun, 0); run(0.2); }
+    CHECK(msg() == kPiPause, "START: pause"); run(4); energy = 0; c0 = calls; run(1); CHECK(energy < 1e-3 && calls == c0, "pause is silent, nothing moves"); set(kPiRun, 1); run(0.1); CHECK(P(kPiRun) == 1, "goes on");
+    for (int i = 0; i < 20000 && dots() != kTextPull; ++i) { if (P(kPiRun) != 1) { run(1.5); note(L, true); note(L, false); } run(0.01); }     // until a ball waits: nobody shoots it now
+    { auto count = [&](double s) { int last = plain(kPiStep, 16), n = 0; for (int i = 0; i < s * 100; ++i) { run(0.01); const int k = plain(kPiStep, 16); if (k != last) ++n; last = k; } return n; }; int n = count(3.5); CHECK(n >= 17 && n <= 20, "MPC stopped: Boom Bap in its own tempo, %d sixteenths in 3 s", n); set(kPiStyle, 1); n = count(3.5); CHECK(n >= 23 && n <= 26 , "Electro is faster, %d", n);
+      clockInfo.tempo = 150; clockInfo.flags = kVstTempoValid | kVstPpqPosValid | kVstTransportPlaying; for (int i = 0; i < 400; ++i) { clockInfo.ppqPos = 16 + i * B / 44100.0 * 2.5; run(0.0); } for (int k = 0; k < 40; ++k) { clockInfo.ppqPos = 17.6; run(0.0); } CHECK(plain(kPiStep, 16) == 7, "MPC plays: the track is in step with it (%d)", plain(kPiStep, 16)); clockInfo.flags = 0; }
+    { set(kPiRun, 0); run(4); energy = 0; run(0.5); CHECK(energy < 1e-3, "pause: silent"); set(kPiStyle, 0); run(1); CHECK(energy > 1, "style turned in the pause: the whole track for a moment"); run(5); energy = 0; run(0.5); CHECK(energy < 1e-3, "then silent again"); set(kPiBeatVol, 0); run(0.5); CHECK(text(kPiBeatVol) == "OFF" && energy < 1e-3, "Beat Volume down: OFF"); set(kPiBeatVol, 0.75f); run(5); set(kPiRun, 1); run(0.1); }
+    note(77, true); note(78, true); run(0.1); CHECK(msg() == kPiNone, "two strange notes: plays on"); note(79, true); run(0.1); CHECK(msg() == kPiLearn1 && P(kPiRun) == 0, "three strange notes: asks for the pads again"); note(L, true); note(L, false); run(0.05); CHECK(msg() == kPiLearn1 + 1, "second the ball"); note(A, true); note(A, false); note(R, true); note(R, false); run(0.1); CHECK(P(kPiRun) == 1 && plain(kPiNote0 + 1, 128) == R + 1 && plain(kPiNote0 + 2, 128) == A + 1, "and goes on");
+    // --- project
+    run(1); const int record = plain(kPiBest, 9999990); void* ch; VstIntPtr sz = e->dispatcher(e, effGetChunk, 0, 0, &ch, 0); std::vector<char> st((char*)ch, (char*)ch + sz);
+    AEffect* f = VSTPluginMain(host); f->dispatcher(f, effSetSampleRate, 0, 0, nullptr, 48000.0f); f->dispatcher(f, effMainsChanged, 0, 1, nullptr, 0); f->dispatcher(f, effSetChunk, 0, sz, st.data(), 0); for (int i = 0; i < 1000; ++i) f->processReplacing(f, nullptr, out, B);
+    CHECK(std::lround(f->getParameter(f, kPiBest) * 9999990) == record && f->getParameter(f, kPiRun) == 0 && std::lround(f->getParameter(f, kPiNote0) * 128) == L + 1 && f->getParameter(f, kPage) == 1, "project opened again: record %d, pads and page kept, stopped", record); f->dispatcher(f, effClose, 0, 0, nullptr, 0);
+    run(3); set(kBoRun, 1); run(0.2); CHECK(P(kPiRun) == 0 && msg() == kPiTap && page() == 2, "Break Beat Box takes the pads and the page"); e->dispatcher(e, effSetProgram, 0, 7, nullptr, 0); run(1); CHECK(page() == 6 && msg() == kPiGo, "program Pinball");
+    e->dispatcher(e, effClose, 0, 0, nullptr, 0); std::printf("%d failures\n", fails); return fails;
+}
