@@ -1,7 +1,7 @@
 {
   "name": "Vintage Games",
   "manufacturer": "Nuxman",
-  "version": "3.9.1",
+  "version": "5.2.1",
   "sdk-version": "1.2",
   "format": "vst2",
   "kind": "instrument",
@@ -11,7 +11,7 @@
   "category": "Synth",
   "file32": "VST/vintage-games-arm32.so",
   "file64": "VST/vintage-games-arm64.so",
-  "description": "Vintage Games: classic games played with the Q-Link knobs. Scope Tennis for one or two players, Break Beat Box, colourful blocks with falling extras for one or two players, Coast Run, a drive along the coast, Beat Belt, coloured pads roll down conveyor belts onto a sled with three stacks, every colour is an instrument of your band, and Pinball in a lounge of 1978: a table with a small room, a tunnel, ramps and multiball, where your hits play the tune and the record scratches.",
+  "description": "Vintage Games: classic games played with the Q-Link knobs. Scope Tennis for one or two players, Break Beat Box with walls that are different every time, alone or as a duel, Coast Run, a drive through eight landscapes, Beat Belt, coloured pads roll down conveyor belts and every colour is an instrument of your band, Pinball in a lounge of the seventies, where your hits build the track, and Astro Slay, a flight through space.",
   "author": "Nuxman",
   "url": "",
   "license": "MIT"
