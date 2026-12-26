@@ -1,0 +1,890 @@
+0|volume|Volume|0|-40|0|-12|
+1|pong_left|Left|0|0|100|50|
+2|pong_players|Players|3|0|2|0|1 Player,2 Players,Demo,
+3|pong_speed|Ball|3|0|3|1|Slow,Normal,Fast,Turbo,
+4|pong_right|Right|0|0|100|50|
+5|pong_level|Computer|3|0|2|1|Easy,Medium,Hard,
+6|pong_gear|Gear|3|0|3|2|1x,1.5x,2x,3x,
+7|pong_rate|Pictures|3|0|3|2|25 / s,30 / s,40 / s,60 / s,
+8|pong_run|Run|3|0|1|0|Off,On,
+9|pong_ballx|Ball X|0|0|1|0.5|
+10|pong_bally|Ball Y|0|0|1|0.5|
+11|pong_showleft|Show Left|1|0|122|61|
+12|pong_showright|Show Right|1|0|122|61|
+13|pong_scoreleft|Score Left|1|0|11|0|
+14|pong_scoreright|Score Right|1|0|11|0|
+15|pong_message|Message|1|0|5|1|
+16|pong_column1|Column 1|1|0|26|0|
+17|pong_column2|Column 2|1|0|26|0|
+18|pong_column3|Column 3|1|0|26|0|
+19|pong_column4|Column 4|1|0|26|0|
+20|pong_column5|Column 5|1|0|26|0|
+21|pong_column6|Column 6|1|0|26|0|
+22|pong_column7|Column 7|1|0|26|0|
+23|pong_column8|Column 8|1|0|26|0|
+24|pong_column9|Column 9|1|0|26|0|
+25|pong_column10|Column 10|1|0|26|0|
+26|pong_column11|Column 11|1|0|26|0|
+27|pong_column12|Column 12|1|0|26|0|
+28|pong_column13|Column 13|1|0|26|0|
+29|pong_column14|Column 14|1|0|26|0|
+30|pong_column15|Column 15|1|0|26|0|
+31|pong_column16|Column 16|1|0|26|0|
+32|pong_column17|Column 17|1|0|26|0|
+33|pong_column18|Column 18|1|0|26|0|
+34|pong_column19|Column 19|1|0|26|0|
+35|pong_column20|Column 20|1|0|26|0|
+36|pong_column21|Column 21|1|0|26|14|
+37|pong_column22|Column 22|1|0|26|0|
+38|pong_column23|Column 23|1|0|26|0|
+39|pong_column24|Column 24|1|0|26|0|
+40|pong_column25|Column 25|1|0|26|0|
+41|pong_column26|Column 26|1|0|26|0|
+42|pong_column27|Column 27|1|0|26|0|
+43|pong_column28|Column 28|1|0|26|0|
+44|pong_column29|Column 29|1|0|26|0|
+45|pong_column30|Column 30|1|0|26|0|
+46|pong_column31|Column 31|1|0|26|0|
+47|pong_column32|Column 32|1|0|26|0|
+48|pong_column33|Column 33|1|0|26|0|
+49|pong_column34|Column 34|1|0|26|0|
+50|pong_column35|Column 35|1|0|26|0|
+51|pong_column36|Column 36|1|0|26|0|
+52|pong_column37|Column 37|1|0|26|0|
+53|pong_column38|Column 38|1|0|26|0|
+54|pong_column39|Column 39|1|0|26|0|
+55|pong_column40|Column 40|1|0|26|0|
+56|pong_wheels|Wheels|3|0|4|2|Mod L Bend R,Mod R Bend L,Both Left,Both Right,Off,
+57|pong_midi|Strip Input|1|0|3|0|
+58|pong_strip|Strip Feel|3|0|2|0|Fine,Medium,Direct,
+59|vintage_game|Game|3|0|5|0|Scope Tennis,Break Beat Box,Coast Run,Step Stack,Break Beat Box Duo,Pinball,
+60|breakout_best|Best|1|0|999999|0|
+61|breakout_paddle|Paddle|0|0|100|50|
+62|breakout_speed|Ball Speed|3|0|3|1|Slow,Normal,Fast,Turbo,
+63|breakout_effects|Effects|3|0|1|1|Off,On,
+64|breakout_run|Run Break Beat Box|3|0|1|0|Off,On,
+65|breakout_score|Score|1|0|999999|0|
+66|breakout_level|Level|1|1|99|1|
+67|breakout_lives|Lives|1|0|5|3|
+68|breakout_message|Text|1|0|6|6|
+69|breakout_pad|Show Paddle|1|0|122|61|
+70|breakout_size|Paddle Size|3|0|1|0|Normal,Big,
+71|breakout_glue|Glue|3|0|1|0|Off,On,
+72|breakout_extra|Extra|1|0|6|0|
+73|breakout_time|Time Left|1|0|32|0|
+74|breakout_ball1x|Ball 1 X|0|0|1|1|
+75|breakout_ball1y|Ball 1 Y|0|0|1|0.9|
+76|breakout_ball2x|Ball 2 X|0|0|1|1|
+77|breakout_ball2y|Ball 2 Y|0|0|1|0.9|
+78|breakout_ball3x|Ball 3 X|0|0|1|1|
+79|breakout_ball3y|Ball 3 Y|0|0|1|0.9|
+80|breakout_dot1x|Dot 1 X|0|0|1|1|
+81|breakout_dot1y|Dot 1 Y|0|0|1|0.9|
+82|breakout_dot2x|Dot 2 X|0|0|1|1|
+83|breakout_dot2y|Dot 2 Y|0|0|1|0.9|
+84|breakout_dot3x|Dot 3 X|0|0|1|1|
+85|breakout_dot3y|Dot 3 Y|0|0|1|0.9|
+86|breakout_dot4x|Dot 4 X|0|0|1|1|
+87|breakout_dot4y|Dot 4 Y|0|0|1|0.9|
+88|breakout_dot5x|Dot 5 X|0|0|1|1|
+89|breakout_dot5y|Dot 5 Y|0|0|1|0.9|
+90|breakout_extra1x|Falling 1 X|0|0|1|1|
+91|breakout_extra1y|Falling 1 Y|0|0|1|0.9|
+92|breakout_extra2x|Falling 2 X|0|0|1|1|
+93|breakout_extra2y|Falling 2 Y|0|0|1|0.9|
+94|breakout_extra3x|Falling 3 X|0|0|1|1|
+95|breakout_extra3y|Falling 3 Y|0|0|1|0.9|
+96|breakout_extra4x|Falling 4 X|0|0|1|1|
+97|breakout_extra4y|Falling 4 Y|0|0|1|0.9|
+98|breakout_extra5x|Falling 5 X|0|0|1|1|
+99|breakout_extra5y|Falling 5 Y|0|0|1|0.9|
+100|breakout_extra6x|Falling 6 X|0|0|1|1|
+101|breakout_extra6y|Falling 6 Y|0|0|1|0.9|
+102|breakout_block1|Block 1|1|0|13|0|
+103|breakout_block2|Block 2|1|0|13|0|
+104|breakout_block3|Block 3|1|0|13|3|
+105|breakout_block4|Block 4|1|0|13|4|
+106|breakout_block5|Block 5|1|0|13|5|
+107|breakout_block6|Block 6|1|0|13|6|
+108|breakout_block7|Block 7|1|0|13|7|
+109|breakout_block8|Block 8|1|0|13|8|
+110|breakout_block9|Block 9|1|0|13|0|
+111|breakout_block10|Block 10|1|0|13|0|
+112|breakout_block11|Block 11|1|0|13|3|
+113|breakout_block12|Block 12|1|0|13|4|
+114|breakout_block13|Block 13|1|0|13|5|
+115|breakout_block14|Block 14|1|0|13|6|
+116|breakout_block15|Block 15|1|0|13|7|
+117|breakout_block16|Block 16|1|0|13|8|
+118|breakout_block17|Block 17|1|0|13|0|
+119|breakout_block18|Block 18|1|0|13|0|
+120|breakout_block19|Block 19|1|0|13|3|
+121|breakout_block20|Block 20|1|0|13|4|
+122|breakout_block21|Block 21|1|0|13|5|
+123|breakout_block22|Block 22|1|0|13|6|
+124|breakout_block23|Block 23|1|0|13|7|
+125|breakout_block24|Block 24|1|0|13|8|
+126|breakout_block25|Block 25|1|0|13|0|
+127|breakout_block26|Block 26|1|0|13|0|
+128|breakout_block27|Block 27|1|0|13|3|
+129|breakout_block28|Block 28|1|0|13|4|
+130|breakout_block29|Block 29|1|0|13|5|
+131|breakout_block30|Block 30|1|0|13|6|
+132|breakout_block31|Block 31|1|0|13|7|
+133|breakout_block32|Block 32|1|0|13|8|
+134|breakout_block33|Block 33|1|0|13|0|
+135|breakout_block34|Block 34|1|0|13|0|
+136|breakout_block35|Block 35|1|0|13|3|
+137|breakout_block36|Block 36|1|0|13|4|
+138|breakout_block37|Block 37|1|0|13|5|
+139|breakout_block38|Block 38|1|0|13|6|
+140|breakout_block39|Block 39|1|0|13|7|
+141|breakout_block40|Block 40|1|0|13|8|
+142|breakout_block41|Block 41|1|0|13|0|
+143|breakout_block42|Block 42|1|0|13|0|
+144|breakout_block43|Block 43|1|0|13|3|
+145|breakout_block44|Block 44|1|0|13|4|
+146|breakout_block45|Block 45|1|0|13|5|
+147|breakout_block46|Block 46|1|0|13|6|
+148|breakout_block47|Block 47|1|0|13|7|
+149|breakout_block48|Block 48|1|0|13|8|
+150|breakout_block49|Block 49|1|0|13|0|
+151|breakout_block50|Block 50|1|0|13|0|
+152|breakout_block51|Block 51|1|0|13|3|
+153|breakout_block52|Block 52|1|0|13|4|
+154|breakout_block53|Block 53|1|0|13|5|
+155|breakout_block54|Block 54|1|0|13|6|
+156|breakout_block55|Block 55|1|0|13|7|
+157|breakout_block56|Block 56|1|0|13|8|
+158|breakout_block57|Block 57|1|0|13|0|
+159|breakout_block58|Block 58|1|0|13|0|
+160|breakout_block59|Block 59|1|0|13|3|
+161|breakout_block60|Block 60|1|0|13|4|
+162|breakout_block61|Block 61|1|0|13|5|
+163|breakout_block62|Block 62|1|0|13|6|
+164|breakout_block63|Block 63|1|0|13|7|
+165|breakout_block64|Block 64|1|0|13|8|
+166|breakout_block65|Block 65|1|0|13|0|
+167|breakout_block66|Block 66|1|0|13|0|
+168|breakout_block67|Block 67|1|0|13|3|
+169|breakout_block68|Block 68|1|0|13|4|
+170|breakout_block69|Block 69|1|0|13|5|
+171|breakout_block70|Block 70|1|0|13|6|
+172|breakout_block71|Block 71|1|0|13|7|
+173|breakout_block72|Block 72|1|0|13|8|
+174|breakout_block73|Block 73|1|0|13|0|
+175|breakout_block74|Block 74|1|0|13|0|
+176|breakout_block75|Block 75|1|0|13|3|
+177|breakout_block76|Block 76|1|0|13|4|
+178|breakout_block77|Block 77|1|0|13|5|
+179|breakout_block78|Block 78|1|0|13|6|
+180|breakout_block79|Block 79|1|0|13|7|
+181|breakout_block80|Block 80|1|0|13|8|
+182|coast_best|Best Drive|1|0|999999|0|
+183|coast_steer|Steering|0|0|100|50|
+184|coast_traffic|Traffic|3|0|3|2|None,Few,Normal,Heavy,
+185|coast_mode|Steer Mode|3|0|1|0|Direct,Wheel,
+186|coast_run|Run Coast|3|0|1|0|Off,On,
+187|coast_score|Drive Score|1|0|999999|0|
+188|coast_time|Time|1|0|99|0|
+189|coast_stage|Stage|1|1|99|1|
+190|coast_speed|Speed|1|0|300|0|
+191|coast_pedal|Pedal|1|0|20|10|
+192|coast_way|Way|1|0|40|0|
+193|coast_message|Road Text|1|0|5|5|
+194|coast_road1|Road 1|1|0|23|0|
+195|coast_road2|Road 2|1|0|23|0|
+196|coast_road3|Road 3|1|0|23|0|
+197|coast_road4|Road 4|1|0|23|0|
+198|coast_road5|Road 5|1|0|23|0|
+199|coast_road6|Road 6|1|0|23|0|
+200|coast_hills|Hills|1|0|124|0|
+201|coast_x|Car X|0|0|1|0.5|
+202|coast_y|Car Y|0|0|1|0.5|
+203|coast_look|Car Look|3|0|2|1|Left,Straight,Right,
+204|coast_car1x|Traffic 1 X|0|0|1|0.5|
+205|coast_car1y|Traffic 1 Y|0|0|1|0.5|
+206|coast_car1look|Traffic 1 Look|3|0|27|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,
+207|coast_car2x|Traffic 2 X|0|0|1|0.5|
+208|coast_car2y|Traffic 2 Y|0|0|1|0.5|
+209|coast_car2look|Traffic 2 Look|3|0|27|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,
+210|coast_car3x|Traffic 3 X|0|0|1|0.5|
+211|coast_car3y|Traffic 3 Y|0|0|1|0.5|
+212|coast_car3look|Traffic 3 Look|3|0|27|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,
+213|coast_strip|Road Strip|3|0|17|0|1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,
+214|coast_detail|Road|3|0|1|0|Full,Half,
+215|coast_scene|Landscape|3|0|2|0|Coast,Country,Winter,
+216|coast_gatex|Banner X|0|0|1|0.5|
+217|coast_gatey|Banner Y|0|0|1|0.5|
+218|coast_gate|Banner|3|0|48|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,
+219|deca_event|Event|3|0|5|0|Grand Prix,100 Metres,Long Jump,Javelin,Hurdles,Discus,
+220|deca_rival|Rival|3|0|2|1|Easy,Medium,Hard,
+221|deca_run|Run Pentathlon|3|0|1|0|Off,On,
+222|deca_learn|Learn Pads|3|0|1|0|Off,On,
+223|deca_best|Best Contest|1|0|99999|0|
+224|deca_record1|Record 100 Metres|1|0|99999|0|
+225|deca_record2|Record Long Jump|1|0|99999|0|
+226|deca_record3|Record Javelin|1|0|99999|0|
+227|deca_pad1|Run Pad 1|1|1|16|1|
+228|deca_pad2|Run Pad 2|1|1|16|2|
+229|deca_pad3|Action Pad|1|1|16|4|
+230|deca_scene|Stadium|3|0|4|0|Track,Pit,Field,Hurdles,Discus,
+231|deca_stands|Stands|1|0|47|0|
+232|deca_mex|Athlete X|0|0|1|0.5|
+233|deca_mey|Athlete Y|0|0|1|0.5|
+234|deca_melook|Athlete Look|3|0|88|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,
+235|deca_rivalx|Rival X|0|0|1|0.5|
+236|deca_rivaly|Rival Y|0|0|1|0.5|
+237|deca_rivallook|Rival Look|3|0|32|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,
+238|deca_spearx|Javelin X|0|0|1|0.5|
+239|deca_speary|Javelin Y|0|0|1|0.5|
+240|deca_spearlook|Javelin Look|3|0|30|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,
+241|deca_mark1x|Mark 1 X|0|0|1|0.5|
+242|deca_mark1look|Mark 1 Look|3|0|28|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,
+243|deca_mark2x|Mark 2 X|0|0|1|0.5|
+244|deca_mark2look|Mark 2 Look|3|0|28|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,
+245|deca_mark3x|Mark 3 X|0|0|1|0.5|
+246|deca_mark3look|Mark 3 Look|3|0|28|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,
+247|deca_mark4x|Mark 4 X|0|0|1|0.5|
+248|deca_mark4look|Mark 4 Look|3|0|28|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,
+249|deca_mark5x|Mark 5 X|0|0|1|0.5|
+250|deca_mark5look|Mark 5 Look|3|0|28|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,
+251|deca_half|Half|0|0|1|0.5|
+252|deca_gauge|Angle|1|0|31|0|
+253|deca_speed|Run Speed|1|0|14|0|
+254|deca_light1|Pad Light 1|1|0|12|0|
+255|deca_light2|Pad Light 2|1|0|12|0|
+256|deca_light3|Pad Light 3|1|0|12|0|
+257|deca_light4|Pad Light 4|1|0|12|0|
+258|deca_light5|Pad Light 5|1|0|12|0|
+259|deca_light6|Pad Light 6|1|0|12|0|
+260|deca_light7|Pad Light 7|1|0|12|0|
+261|deca_light8|Pad Light 8|1|0|12|0|
+262|deca_light9|Pad Light 9|1|0|12|0|
+263|deca_light10|Pad Light 10|1|0|12|0|
+264|deca_light11|Pad Light 11|1|0|12|0|
+265|deca_light12|Pad Light 12|1|0|12|0|
+266|deca_light13|Pad Light 13|1|0|12|0|
+267|deca_light14|Pad Light 14|1|0|12|0|
+268|deca_light15|Pad Light 15|1|0|12|0|
+269|deca_light16|Pad Light 16|1|0|12|0|
+270|deca_message|Stadium Text|1|0|18|1|
+271|deca_title|Event Title|1|0|10|0|
+272|deca_hint|Hint|1|0|8|0|
+273|deca_now|Result|1|0|99999|0|
+274|deca_points|Points|1|0|99999|0|
+275|deca_record|Record|1|0|99999|0|
+276|deca_note1|Run Pad 1 Note|1|0|128|0|
+277|deca_note2|Run Pad 2 Note|1|0|128|0|
+278|deca_note3|Action Pad Note|1|0|128|0|
+279|deca_manx|Starter X|0|0|1|0.5|
+280|deca_man|Starter Look|3|0|4|0|0,1,2,3,4,
+281|deca_jumperx|Jumper X|0|0|1|0.5|
+282|deca_jumpery|Jumper Y|0|0|1|0.5|
+283|deca_jumperlook|Jumper Look|3|0|37|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,
+284|deca_rival2x|Rival 2 X|0|0|1|0.5|
+285|deca_rival2y|Rival 2 Y|0|0|1|0.5|
+286|deca_rival2look|Rival 2 Look|3|0|32|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,
+287|deca_rival3x|Rival 3 X|0|0|1|0.5|
+288|deca_rival3y|Rival 3 Y|0|0|1|0.5|
+289|deca_rival3look|Rival 3 Look|3|0|32|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,
+290|deca_record4|Record Hurdles|1|0|99999|0|
+291|deca_record5|Record Discus|1|0|99999|0|
+292|deca_hurdle1x|Hurdle 1 X|0|0|1|0.5|
+293|deca_hurdle1look|Hurdle 1 Look|3|0|4|0|0,1,2,3,4,
+294|deca_hurdle2x|Hurdle 2 X|0|0|1|0.5|
+295|deca_hurdle2look|Hurdle 2 Look|3|0|4|0|0,1,2,3,4,
+296|deca_hurdle3x|Hurdle 3 X|0|0|1|0.5|
+297|deca_hurdle3look|Hurdle 3 Look|3|0|4|0|0,1,2,3,4,
+298|deca_hurdle4x|Hurdle 4 X|0|0|1|0.5|
+299|deca_hurdle4look|Hurdle 4 Look|3|0|4|0|0,1,2,3,4,
+300|deca_barx|Bar X|0|0|1|0.5|
+301|deca_bar|Bar|3|0|4|0|0,1,2,3,4,
+302|deca_power|Power|1|0|100|0|
+303|duel_source1|Control 1|3|0|11|0|Q-Link 1,Q-Link 2,Q-Link 3,Q-Link 4,Q-Link 5,Q-Link 6,Q-Link 7,Q-Link 8,Mod Wheel,Touch Strip,Finger Left,Finger Right,
+304|duel_source2|Control 2|3|0|11|3|Q-Link 1,Q-Link 2,Q-Link 3,Q-Link 4,Q-Link 5,Q-Link 6,Q-Link 7,Q-Link 8,Mod Wheel,Touch Strip,Finger Left,Finger Right,
+305|duel_speed|Ball|3|0|3|1|Slow,Normal,Fast,Turbo,
+306|duel_win|Wins at|3|0|2|1|25 Points,50 Points,100 Points,
+307|duel_extras|Extras|3|0|1|1|Off,On,
+308|duel_knob1|Duel Knob 1|0|0|100|50|
+309|duel_knob2|Duel Knob 2|0|0|100|50|
+310|duel_knob3|Duel Knob 3|0|0|100|50|
+311|duel_knob4|Duel Knob 4|0|0|100|50|
+312|duel_knob5|Duel Knob 5|0|0|100|50|
+313|duel_knob6|Duel Knob 6|0|0|100|50|
+314|duel_knob7|Duel Knob 7|0|0|100|50|
+315|duel_knob8|Duel Knob 8|0|0|100|50|
+316|duel_knob9|Finger Left|0|0|100|50|
+317|duel_knob10|Finger Right|0|0|100|50|
+318|duel_run|Run Duel|3|0|1|0|Off,On,
+319|duel_ask1|Ask Player 1|3|0|1|0|Off,On,
+320|duel_ask2|Ask Player 2|3|0|1|0|Off,On,
+321|duel_score1|Score 1|1|0|199|0|
+322|duel_score2|Score 2|1|0|199|0|
+323|duel_last|Last Hit|1|0|2|0|
+324|duel_message|Duel Text|1|0|7|1|
+325|duel_pad1|Paddle 1|0|0|1|0.5|
+326|duel_pad2|Paddle 2|0|0|1|0.5|
+327|duel_size1|Size 1|3|0|1|0|Normal,Big,
+328|duel_size2|Size 2|3|0|1|0|Normal,Big,
+329|duel_ball1x|Duel Ball 1 X|0|0|1|1|
+330|duel_ball1y|Duel Ball 1 Y|0|0|1|0.9|
+331|duel_ball2x|Duel Ball 2 X|0|0|1|1|
+332|duel_ball2y|Duel Ball 2 Y|0|0|1|0.9|
+333|duel_ball3x|Duel Ball 3 X|0|0|1|1|
+334|duel_ball3y|Duel Ball 3 Y|0|0|1|0.9|
+335|duel_dot1x|Duel Dot 1 X|0|0|1|1|
+336|duel_dot1y|Duel Dot 1 Y|0|0|1|0.9|
+337|duel_dot2x|Duel Dot 2 X|0|0|1|1|
+338|duel_dot2y|Duel Dot 2 Y|0|0|1|0.9|
+339|duel_dot3x|Duel Dot 3 X|0|0|1|1|
+340|duel_dot3y|Duel Dot 3 Y|0|0|1|0.9|
+341|duel_dot4x|Duel Dot 4 X|0|0|1|1|
+342|duel_dot4y|Duel Dot 4 Y|0|0|1|0.9|
+343|duel_dot5x|Duel Dot 5 X|0|0|1|1|
+344|duel_dot5y|Duel Dot 5 Y|0|0|1|0.9|
+345|duel_extra1x|Duel Extra 1 X|0|0|1|1|
+346|duel_extra1y|Duel Extra 1 Y|0|0|1|0.9|
+347|duel_extra2x|Duel Extra 2 X|0|0|1|1|
+348|duel_extra2y|Duel Extra 2 Y|0|0|1|0.9|
+349|duel_extra3x|Duel Extra 3 X|0|0|1|1|
+350|duel_extra3y|Duel Extra 3 Y|0|0|1|0.9|
+351|duel_extra4x|Duel Extra 4 X|0|0|1|1|
+352|duel_extra4y|Duel Extra 4 Y|0|0|1|0.9|
+353|duel_block1|Duel Block 1|1|0|13|1|
+354|duel_block2|Duel Block 2|1|0|13|0|
+355|duel_block3|Duel Block 3|1|0|13|9|
+356|duel_block4|Duel Block 4|1|0|13|0|
+357|duel_block5|Duel Block 5|1|0|13|1|
+358|duel_block6|Duel Block 6|1|0|13|2|
+359|duel_block7|Duel Block 7|1|0|13|4|
+360|duel_block8|Duel Block 8|1|0|13|6|
+361|duel_block9|Duel Block 9|1|0|13|8|
+362|duel_block10|Duel Block 10|1|0|13|2|
+363|duel_block11|Duel Block 11|1|0|13|0|
+364|duel_block12|Duel Block 12|1|0|13|0|
+365|duel_block13|Duel Block 13|1|0|13|0|
+366|duel_block14|Duel Block 14|1|0|13|0|
+367|duel_block15|Duel Block 15|1|0|13|0|
+368|duel_block16|Duel Block 16|1|0|13|0|
+369|duel_block17|Duel Block 17|1|0|13|0|
+370|duel_block18|Duel Block 18|1|0|13|0|
+371|duel_block19|Duel Block 19|1|0|13|0|
+372|duel_block20|Duel Block 20|1|0|13|0|
+373|duel_block21|Duel Block 21|1|0|13|5|
+374|duel_block22|Duel Block 22|1|0|13|0|
+375|duel_block23|Duel Block 23|1|0|13|11|
+376|duel_block24|Duel Block 24|1|0|13|0|
+377|duel_block25|Duel Block 25|1|0|13|5|
+378|duel_block26|Duel Block 26|1|0|13|6|
+379|duel_block27|Duel Block 27|1|0|13|0|
+380|duel_block28|Duel Block 28|1|0|13|11|
+381|duel_block29|Duel Block 29|1|0|13|0|
+382|duel_block30|Duel Block 30|1|0|13|6|
+383|duel_block31|Duel Block 31|1|0|13|0|
+384|duel_block32|Duel Block 32|1|0|13|0|
+385|duel_block33|Duel Block 33|1|0|13|0|
+386|duel_block34|Duel Block 34|1|0|13|0|
+387|duel_block35|Duel Block 35|1|0|13|0|
+388|duel_block36|Duel Block 36|1|0|13|0|
+389|duel_block37|Duel Block 37|1|0|13|0|
+390|duel_block38|Duel Block 38|1|0|13|0|
+391|duel_block39|Duel Block 39|1|0|13|0|
+392|duel_block40|Duel Block 40|1|0|13|0|
+393|duel_block41|Duel Block 41|1|0|13|1|
+394|duel_block42|Duel Block 42|1|0|13|3|
+395|duel_block43|Duel Block 43|1|0|13|5|
+396|duel_block44|Duel Block 44|1|0|13|7|
+397|duel_block45|Duel Block 45|1|0|13|1|
+398|duel_block46|Duel Block 46|1|0|13|2|
+399|duel_block47|Duel Block 47|1|0|13|0|
+400|duel_block48|Duel Block 48|1|0|13|9|
+401|duel_block49|Duel Block 49|1|0|13|0|
+402|duel_block50|Duel Block 50|1|0|13|2|
+403|vintage_page|Page|3|0|6|0|Menu,Scope Tennis,Break Beat Box,Coast Run,Step Stack,Break Beat Box Duo,Pinball,
+404|vintage_knob1|Knob 1|0|0|100|50|
+405|vintage_knob2|Knob 2|0|0|100|50|
+406|vintage_knob3|Knob 3|0|0|100|50|
+407|vintage_knob4|Knob 4|0|0|100|50|
+408|vintage_knob5|Knob 5|0|0|100|50|
+409|vintage_knob6|Knob 6|0|0|100|50|
+410|vintage_knob7|Knob 7|0|0|100|50|
+411|vintage_knob8|Knob 8|0|0|100|50|
+412|vintage_knob9|Knob 9|0|0|100|50|
+413|vintage_knob10|Knob 10|0|0|100|50|
+414|vintage_knob11|Knob 11|0|0|100|50|
+415|vintage_knob12|Knob 12|0|0|100|50|
+416|vintage_knob13|Knob 13|0|0|100|50|
+417|vintage_knob14|Knob 14|0|0|100|50|
+418|vintage_knob15|Knob 15|0|0|100|50|
+419|vintage_knob16|Knob 16|0|0|100|50|
+420|pin_best|Best Pinball|1|0|9.99999e+06|0|
+421|pin_balls|Balls|3|0|1|0|3 Balls,5 Balls,
+422|pin_speed|Table|3|0|2|1|Slow,Normal,Fast,
+423|pin_beat|Beat|3|0|1|1|Off,On,
+424|pin_run|Run Pinball|3|0|1|0|Off,On,
+425|pin_learn|Learn Pin Pads|3|0|1|0|Off,On,
+426|pin_note1|Pin Pad Note 1|1|0|128|0|
+427|pin_note2|Pin Pad Note 2|1|0|128|0|
+428|pin_note3|Pin Pad Note 3|1|0|128|0|
+429|pin_score|Pin Score|1|0|9.99999e+06|0|
+430|pin_ball|Pin Ball No|1|1|5|1|
+431|pin_message|Pin Text|1|0|8|1|
+432|pin_dots|Dot Text|1|0|38|0|
+433|pin_mult|Multiplier|1|0|3|0|
+434|pin_do1|Task 1|1|0|4|0|
+435|pin_do2|Task 2|1|0|3|0|
+436|pin_do3|Task 3|1|0|3|0|
+437|pin_do4|Task 4|1|0|5|0|
+438|pin_lane1|Lane 1|1|0|1|0|
+439|pin_lane2|Lane 2|1|0|1|0|
+440|pin_lane3|Lane 3|1|0|1|0|
+441|pin_target1|Target 1|1|0|2|0|
+442|pin_target2|Target 2|1|0|2|0|
+443|pin_target3|Target 3|1|0|2|0|
+444|pin_target4|Target 4|1|0|2|0|
+445|pin_bumper1|Bumper 1|1|0|5|0|
+446|pin_bumper2|Bumper 2|1|0|5|0|
+447|pin_bumper3|Bumper 3|1|0|5|0|
+448|pin_sling1|Sling 1|1|0|2|0|
+449|pin_sling2|Sling 2|1|0|2|0|
+450|pin_flip1|Flipper 1|1|0|8|0|
+451|pin_flip2|Flipper 2|1|0|8|0|
+452|pin_disc|Record Turn|1|0|23|0|
+453|pin_spin1|Spinner 1|1|0|7|0|
+454|pin_spin2|Spinner 2|1|0|7|0|
+455|pin_switch|Ramp Switch|1|0|1|0|
+456|pin_plunger|Plunger|1|0|8|0|
+457|pin_arrow|Arrow|1|0|7|0|
+458|pin_save|Ball Save|1|0|1|0|
+459|pin_tapex|Cassette X|0|0|1|0.5|
+460|pin_tape|Cassette|3|0|3|0|0,1,2,3,
+461|pin_pad1|Pin Pad 1|1|0|2|0|
+462|pin_pad2|Pin Pad 2|1|0|2|0|
+463|pin_pad3|Pin Pad 3|1|0|2|0|
+464|pin_ball1x|Pin Ball 1 X|0|0|1|0.5|
+465|pin_ball1y|Pin Ball 1 Y|0|0|1|0.5|
+466|pin_ball2x|Pin Ball 2 X|0|0|1|0.5|
+467|pin_ball2y|Pin Ball 2 Y|0|0|1|0.5|
+468|pin_ball3x|Pin Ball 3 X|0|0|1|0.5|
+469|pin_ball3y|Pin Ball 3 Y|0|0|1|0.5|
+470|pin_high1x|High Ball 1 X|0|0|1|0.5|
+471|pin_high1y|High Ball 1 Y|0|0|1|0.5|
+472|pin_high2x|High Ball 2 X|0|0|1|0.5|
+473|pin_high2y|High Ball 2 Y|0|0|1|0.5|
+474|pin_high3x|High Ball 3 X|0|0|1|0.5|
+475|pin_high3y|High Ball 3 Y|0|0|1|0.5|
+476|pin_step|Beat Step|1|0|16|0|
+477|pin_row1|Beat Row 1|1|0|255|0|
+478|pin_row2|Beat Row 2|1|0|255|0|
+479|pin_row3|Beat Row 3|1|0|255|0|
+480|vintage_music|Music|0|-40|0|-10|
+481|pin_style|Style|3|0|1|0|Boom Bap,Electro,
+482|pin_beatvol|Beat Volume|0|-40|0|-10|
+483|pin_track1|Track 1|1|0|5|1|
+484|pin_track2|Track 2|1|0|5|0|
+485|pin_track3|Track 3|1|0|5|0|
+486|pin_track4|Track 4|1|0|5|0|
+487|pin_track5|Track 5|1|0|5|0|
+488|pin_track6|Track 6|1|0|5|0|
+489|pin_magnet1|Magnet 1|1|0|1|1|
+490|pin_magnet2|Magnet 2|1|0|1|1|
+491|pin_vibe1|Letter V|1|0|2|0|
+492|pin_vibe2|Letter I|1|0|2|0|
+493|pin_vibe3|Letter B|1|0|2|0|
+494|pin_vibe4|Letter E|1|0|2|0|
+495|pin_tom|Tom|1|0|5|0|
+496|pin_conga|Conga|1|0|5|0|
+497|pin_look1|Ball Look 1|3|0|8|0|0,1,2,3,4,5,6,7,8,
+498|pin_look2|Ball Look 2|3|0|8|0|0,1,2,3,4,5,6,7,8,
+499|pin_look3|Ball Look 3|3|0|8|0|0,1,2,3,4,5,6,7,8,
+500|pin_reel|Reel|1|0|23|0|
+501|pin_meter1|Meter 1|1|0|12|0|
+502|pin_meter2|Meter 2|1|0|12|0|
+503|pin_meter3|Meter 3|1|0|12|0|
+504|pin_meter4|Meter 4|1|0|12|0|
+505|pin_meter5|Meter 5|1|0|12|0|
+506|pin_meter6|Meter 6|1|0|12|0|
+507|pin_party|Party|3|0|1|0|Off,On,
+508|pin_bonus|Bonus|1|0|7|0|
+509|pin_smoke|Smoke|1|0|19|0|
+510|stack_best|Best Stack|1|0|1e+07|0|
+511|stack_style|Old Style|3|0|1|0|Boom Bap,Electro,
+512|stack_beatvol|Old Beat Volume|0|-40|0|-10|
+513|stack_first|Start Level|3|0|4|0|1,3,5,7,9,
+514|stack_gold|Gold Pads|3|0|1|1|Off,On,
+515|stack_move|Move|0|0|100|50|
+516|stack_run|Run Stack|3|0|1|0|Off,On,
+517|stack_score|Stack Score|1|0|1e+07|0|
+518|stack_level|Stack Level|1|0|99|1|
+519|stack_rows|Rows|1|0|999|0|
+520|stack_message|Stack Text|1|0|7|1|
+521|stack_step|Stack Step|1|0|16|0|
+522|stack_light|Light|0|0|1|0|
+523|stack_beam|Beam|3|0|5|0|0,1,2,3,4,5,
+524|stack_beamx|Beam X|0|0|1|0|
+525|stack_hit|Pad Glow|3|0|1|0|Off,On,
+526|stack_hitx|Pad Glow X|0|0|1|0|
+527|stack_hity|Pad Glow Y|0|0|1|0|
+528|stack_flash|Row Flash|3|0|1|0|Off,On,
+529|stack_flashy|Row Flash Y|0|0|1|0|
+530|stack_next|Next Piece|1|0|48|0|
+531|stack_nextgold|Next Gold|1|0|30|0|
+532|stack_cell1|Stack Cell 1|1|0|14|0|
+533|stack_cell2|Stack Cell 2|1|0|14|0|
+534|stack_cell3|Stack Cell 3|1|0|14|0|
+535|stack_cell4|Stack Cell 4|1|0|14|0|
+536|stack_cell5|Stack Cell 5|1|0|14|0|
+537|stack_cell6|Stack Cell 6|1|0|14|0|
+538|stack_cell7|Stack Cell 7|1|0|14|0|
+539|stack_cell8|Stack Cell 8|1|0|14|0|
+540|stack_cell9|Stack Cell 9|1|0|14|0|
+541|stack_cell10|Stack Cell 10|1|0|14|0|
+542|stack_cell11|Stack Cell 11|1|0|14|0|
+543|stack_cell12|Stack Cell 12|1|0|14|0|
+544|stack_cell13|Stack Cell 13|1|0|14|0|
+545|stack_cell14|Stack Cell 14|1|0|14|0|
+546|stack_cell15|Stack Cell 15|1|0|14|0|
+547|stack_cell16|Stack Cell 16|1|0|14|0|
+548|stack_cell17|Stack Cell 17|1|0|14|0|
+549|stack_cell18|Stack Cell 18|1|0|14|0|
+550|stack_cell19|Stack Cell 19|1|0|14|0|
+551|stack_cell20|Stack Cell 20|1|0|14|0|
+552|stack_cell21|Stack Cell 21|1|0|14|0|
+553|stack_cell22|Stack Cell 22|1|0|14|0|
+554|stack_cell23|Stack Cell 23|1|0|14|0|
+555|stack_cell24|Stack Cell 24|1|0|14|0|
+556|stack_cell25|Stack Cell 25|1|0|14|0|
+557|stack_cell26|Stack Cell 26|1|0|14|0|
+558|stack_cell27|Stack Cell 27|1|0|14|0|
+559|stack_cell28|Stack Cell 28|1|0|14|0|
+560|stack_cell29|Stack Cell 29|1|0|14|0|
+561|stack_cell30|Stack Cell 30|1|0|14|0|
+562|stack_cell31|Stack Cell 31|1|0|14|0|
+563|stack_cell32|Stack Cell 32|1|0|14|0|
+564|stack_cell33|Stack Cell 33|1|0|14|0|
+565|stack_cell34|Stack Cell 34|1|0|14|0|
+566|stack_cell35|Stack Cell 35|1|0|14|0|
+567|stack_cell36|Stack Cell 36|1|0|14|0|
+568|stack_cell37|Stack Cell 37|1|0|14|0|
+569|stack_cell38|Stack Cell 38|1|0|14|0|
+570|stack_cell39|Stack Cell 39|1|0|14|0|
+571|stack_cell40|Stack Cell 40|1|0|14|0|
+572|stack_cell41|Stack Cell 41|1|0|14|0|
+573|stack_cell42|Stack Cell 42|1|0|14|0|
+574|stack_cell43|Stack Cell 43|1|0|14|0|
+575|stack_cell44|Stack Cell 44|1|0|14|0|
+576|stack_cell45|Stack Cell 45|1|0|14|0|
+577|stack_cell46|Stack Cell 46|1|0|14|0|
+578|stack_cell47|Stack Cell 47|1|0|14|0|
+579|stack_cell48|Stack Cell 48|1|0|14|0|
+580|stack_cell49|Stack Cell 49|1|0|14|0|
+581|stack_cell50|Stack Cell 50|1|0|14|0|
+582|stack_cell51|Stack Cell 51|1|0|14|0|
+583|stack_cell52|Stack Cell 52|1|0|14|0|
+584|stack_cell53|Stack Cell 53|1|0|14|0|
+585|stack_cell54|Stack Cell 54|1|0|14|0|
+586|stack_cell55|Stack Cell 55|1|0|14|0|
+587|stack_cell56|Stack Cell 56|1|0|14|0|
+588|stack_cell57|Stack Cell 57|1|0|14|0|
+589|stack_cell58|Stack Cell 58|1|0|14|0|
+590|stack_cell59|Stack Cell 59|1|0|14|0|
+591|stack_cell60|Stack Cell 60|1|0|14|0|
+592|stack_cell61|Stack Cell 61|1|0|14|0|
+593|stack_cell62|Stack Cell 62|1|0|14|0|
+594|stack_cell63|Stack Cell 63|1|0|14|0|
+595|stack_cell64|Stack Cell 64|1|0|14|0|
+596|stack_cell65|Stack Cell 65|1|0|14|0|
+597|stack_cell66|Stack Cell 66|1|0|14|0|
+598|stack_cell67|Stack Cell 67|1|0|14|0|
+599|stack_cell68|Stack Cell 68|1|0|14|0|
+600|stack_cell69|Stack Cell 69|1|0|14|0|
+601|stack_cell70|Stack Cell 70|1|0|14|0|
+602|stack_cell71|Stack Cell 71|1|0|14|0|
+603|stack_cell72|Stack Cell 72|1|0|14|0|
+604|stack_cell73|Stack Cell 73|1|0|14|0|
+605|stack_cell74|Stack Cell 74|1|0|14|0|
+606|stack_cell75|Stack Cell 75|1|0|14|0|
+607|stack_cell76|Stack Cell 76|1|0|14|0|
+608|stack_cell77|Stack Cell 77|1|0|14|0|
+609|stack_cell78|Stack Cell 78|1|0|14|0|
+610|stack_cell79|Stack Cell 79|1|0|14|0|
+611|stack_cell80|Stack Cell 80|1|0|14|0|
+612|stack_cell81|Stack Cell 81|1|0|14|0|
+613|stack_cell82|Stack Cell 82|1|0|14|0|
+614|stack_cell83|Stack Cell 83|1|0|14|0|
+615|stack_cell84|Stack Cell 84|1|0|14|0|
+616|stack_cell85|Stack Cell 85|1|0|14|0|
+617|stack_cell86|Stack Cell 86|1|0|14|0|
+618|stack_cell87|Stack Cell 87|1|0|14|0|
+619|stack_cell88|Stack Cell 88|1|0|14|0|
+620|stack_cell89|Stack Cell 89|1|0|14|0|
+621|stack_cell90|Stack Cell 90|1|0|14|0|
+622|stack_cell91|Stack Cell 91|1|0|14|0|
+623|stack_cell92|Stack Cell 92|1|0|14|0|
+624|stack_cell93|Stack Cell 93|1|0|14|0|
+625|stack_cell94|Stack Cell 94|1|0|14|0|
+626|stack_cell95|Stack Cell 95|1|0|14|0|
+627|stack_cell96|Stack Cell 96|1|0|14|0|
+628|stack_cell97|Stack Cell 97|1|0|14|0|
+629|stack_cell98|Stack Cell 98|1|0|14|0|
+630|stack_cell99|Stack Cell 99|1|0|14|0|
+631|stack_cell100|Stack Cell 100|1|0|14|0|
+632|stack_cell101|Stack Cell 101|1|0|14|0|
+633|stack_cell102|Stack Cell 102|1|0|14|0|
+634|stack_cell103|Stack Cell 103|1|0|14|0|
+635|stack_cell104|Stack Cell 104|1|0|14|0|
+636|stack_cell105|Stack Cell 105|1|0|14|0|
+637|stack_cell106|Stack Cell 106|1|0|14|0|
+638|stack_cell107|Stack Cell 107|1|0|14|0|
+639|stack_cell108|Stack Cell 108|1|0|14|0|
+640|stack_cell109|Stack Cell 109|1|0|14|0|
+641|stack_cell110|Stack Cell 110|1|0|14|0|
+642|stack_cell111|Stack Cell 111|1|0|14|0|
+643|stack_cell112|Stack Cell 112|1|0|14|0|
+644|stack_cell113|Stack Cell 113|1|0|14|0|
+645|stack_cell114|Stack Cell 114|1|0|14|0|
+646|stack_cell115|Stack Cell 115|1|0|14|0|
+647|stack_cell116|Stack Cell 116|1|0|14|0|
+648|stack_cell117|Stack Cell 117|1|0|14|0|
+649|stack_cell118|Stack Cell 118|1|0|14|0|
+650|stack_cell119|Stack Cell 119|1|0|14|0|
+651|stack_cell120|Stack Cell 120|1|0|14|0|
+652|stack_cell121|Stack Cell 121|1|0|14|0|
+653|stack_cell122|Stack Cell 122|1|0|14|0|
+654|stack_cell123|Stack Cell 123|1|0|14|0|
+655|stack_cell124|Stack Cell 124|1|0|14|0|
+656|stack_cell125|Stack Cell 125|1|0|14|0|
+657|stack_cell126|Stack Cell 126|1|0|14|0|
+658|stack_cell127|Stack Cell 127|1|0|14|0|
+659|stack_cell128|Stack Cell 128|1|0|14|0|
+660|stack_cell129|Stack Cell 129|1|0|14|0|
+661|stack_cell130|Stack Cell 130|1|0|14|0|
+662|stack_cell131|Stack Cell 131|1|0|14|0|
+663|stack_cell132|Stack Cell 132|1|0|14|0|
+664|stack_cell133|Stack Cell 133|1|0|14|0|
+665|stack_cell134|Stack Cell 134|1|0|14|0|
+666|stack_cell135|Stack Cell 135|1|0|14|0|
+667|stack_cell136|Stack Cell 136|1|0|14|0|
+668|stack_cell137|Stack Cell 137|1|0|14|0|
+669|stack_cell138|Stack Cell 138|1|0|14|0|
+670|stack_cell139|Stack Cell 139|1|0|14|0|
+671|stack_cell140|Stack Cell 140|1|0|14|0|
+672|stack_cell141|Stack Cell 141|1|0|14|0|
+673|stack_cell142|Stack Cell 142|1|0|14|0|
+674|stack_cell143|Stack Cell 143|1|0|14|0|
+675|stack_cell144|Stack Cell 144|1|0|14|0|
+676|stack_cell145|Stack Cell 145|1|0|14|0|
+677|stack_cell146|Stack Cell 146|1|0|14|0|
+678|stack_cell147|Stack Cell 147|1|0|14|0|
+679|stack_cell148|Stack Cell 148|1|0|14|0|
+680|stack_cell149|Stack Cell 149|1|0|14|0|
+681|stack_cell150|Stack Cell 150|1|0|14|0|
+682|stack_cell151|Stack Cell 151|1|0|14|0|
+683|stack_cell152|Stack Cell 152|1|0|14|0|
+684|stack_cell153|Stack Cell 153|1|0|14|0|
+685|stack_cell154|Stack Cell 154|1|0|14|0|
+686|stack_cell155|Stack Cell 155|1|0|14|0|
+687|stack_cell156|Stack Cell 156|1|0|14|0|
+688|stack_cell157|Stack Cell 157|1|0|14|0|
+689|stack_cell158|Stack Cell 158|1|0|14|0|
+690|stack_cell159|Stack Cell 159|1|0|14|0|
+691|stack_cell160|Stack Cell 160|1|0|14|0|
+692|stack_cell161|Stack Cell 161|1|0|14|0|
+693|stack_cell162|Stack Cell 162|1|0|14|0|
+694|stack_cell163|Stack Cell 163|1|0|14|0|
+695|stack_cell164|Stack Cell 164|1|0|14|0|
+696|stack_cell165|Stack Cell 165|1|0|14|0|
+697|stack_cell166|Stack Cell 166|1|0|14|0|
+698|stack_cell167|Stack Cell 167|1|0|14|0|
+699|stack_cell168|Stack Cell 168|1|0|14|0|
+700|stack_cell169|Stack Cell 169|1|0|14|0|
+701|stack_cell170|Stack Cell 170|1|0|14|0|
+702|stack_cell171|Stack Cell 171|1|0|14|0|
+703|stack_cell172|Stack Cell 172|1|0|14|0|
+704|stack_cell173|Stack Cell 173|1|0|14|0|
+705|stack_cell174|Stack Cell 174|1|0|14|0|
+706|stack_cell175|Stack Cell 175|1|0|14|0|
+707|stack_cell176|Stack Cell 176|1|0|14|0|
+708|stack_cell177|Stack Cell 177|1|0|14|0|
+709|stack_cell178|Stack Cell 178|1|0|14|0|
+710|stack_cell179|Stack Cell 179|1|0|14|0|
+711|stack_cell180|Stack Cell 180|1|0|14|0|
+712|stack_cell181|Stack Cell 181|1|0|14|0|
+713|stack_cell182|Stack Cell 182|1|0|14|0|
+714|stack_cell183|Stack Cell 183|1|0|14|0|
+715|stack_cell184|Stack Cell 184|1|0|14|0|
+716|stack_cell185|Stack Cell 185|1|0|14|0|
+717|stack_cell186|Stack Cell 186|1|0|14|0|
+718|stack_cell187|Stack Cell 187|1|0|14|0|
+719|stack_cell188|Stack Cell 188|1|0|14|0|
+720|stack_cell189|Stack Cell 189|1|0|14|0|
+721|stack_cell190|Stack Cell 190|1|0|14|0|
+722|stack_cell191|Stack Cell 191|1|0|14|0|
+723|stack_cell192|Stack Cell 192|1|0|14|0|
+724|stack_cell193|Stack Cell 193|1|0|14|0|
+725|stack_cell194|Stack Cell 194|1|0|14|0|
+726|stack_cell195|Stack Cell 195|1|0|14|0|
+727|stack_cell196|Stack Cell 196|1|0|14|0|
+728|stack_cell197|Stack Cell 197|1|0|14|0|
+729|stack_cell198|Stack Cell 198|1|0|14|0|
+730|stack_cell199|Stack Cell 199|1|0|14|0|
+731|stack_cell200|Stack Cell 200|1|0|14|0|
+732|stack_cell201|Stack Cell 201|1|0|14|0|
+733|stack_cell202|Stack Cell 202|1|0|14|0|
+734|stack_cell203|Stack Cell 203|1|0|14|0|
+735|stack_cell204|Stack Cell 204|1|0|14|0|
+736|stack_cell205|Stack Cell 205|1|0|14|0|
+737|stack_cell206|Stack Cell 206|1|0|14|0|
+738|stack_cell207|Stack Cell 207|1|0|14|0|
+739|stack_cell208|Stack Cell 208|1|0|14|0|
+740|stack_cell209|Stack Cell 209|1|0|14|0|
+741|stack_cell210|Stack Cell 210|1|0|14|0|
+742|stack_cell211|Stack Cell 211|1|0|14|0|
+743|stack_cell212|Stack Cell 212|1|0|14|0|
+744|stack_cell213|Stack Cell 213|1|0|14|0|
+745|stack_cell214|Stack Cell 214|1|0|14|0|
+746|stack_cell215|Stack Cell 215|1|0|14|0|
+747|stack_cell216|Stack Cell 216|1|0|14|0|
+748|stack_cell217|Stack Cell 217|1|0|14|0|
+749|stack_cell218|Stack Cell 218|1|0|14|0|
+750|stack_cell219|Stack Cell 219|1|0|14|0|
+751|stack_cell220|Stack Cell 220|1|0|14|0|
+752|stack_cell221|Stack Cell 221|1|0|14|0|
+753|stack_cell222|Stack Cell 222|1|0|14|0|
+754|stack_cell223|Stack Cell 223|1|0|14|0|
+755|stack_cell224|Stack Cell 224|1|0|14|0|
+756|belt_best|Best Belt|1|0|1e+07|0|
+757|belt_speed|Speed|3|0|2|1|Slow,Normal,Fast,
+758|belt_style|Style|3|0|1|0|Boom Bap,Electro,
+759|belt_beatvol|Beat Volume|0|-40|0|-8|
+760|belt_move|Sled|0|0|100|50|
+761|belt_run|Run Belt|3|0|1|0|Off,On,
+762|belt_score|Belt Score|1|0|1e+07|0|
+763|belt_level|Belt Level|1|0|99|1|
+764|belt_rows|Belt Rows|1|0|9999|0|
+765|belt_message|Belt Text|1|0|4|1|
+766|belt_down|Belt Down|0|0|1|1|
+767|belt_side|Belt Side|0|0|1|0|
+768|belt_sledx|Sled X|0|0|1|0.5|
+769|belt_fall|Fall|0|0|1|1|
+770|belt_pad1|Belt Pad 1|3|0|50|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,
+771|belt_pad2|Belt Pad 2|3|0|50|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,
+772|belt_pad3|Belt Pad 3|3|0|50|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,
+773|belt_pad4|Belt Pad 4|3|0|50|0|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,
+774|belt_pad5|Belt Pad 5|3|0|8|0|0,1,2,3,4,5,6,7,8,
+775|belt_pad6|Belt Pad 6|3|0|8|0|0,1,2,3,4,5,6,7,8,
+776|belt_pad7|Belt Pad 7|3|0|8|0|0,1,2,3,4,5,6,7,8,
+777|belt_pad8|Belt Pad 8|3|0|8|0|0,1,2,3,4,5,6,7,8,
+778|belt_pad9|Belt Pad 9|3|0|8|0|0,1,2,3,4,5,6,7,8,
+779|belt_pad10|Belt Pad 10|3|0|8|0|0,1,2,3,4,5,6,7,8,
+780|belt_pad11|Belt Pad 11|3|0|8|0|0,1,2,3,4,5,6,7,8,
+781|belt_pad12|Belt Pad 12|3|0|8|0|0,1,2,3,4,5,6,7,8,
+782|belt_pad13|Belt Pad 13|3|0|12|0|0,1,2,3,4,5,6,7,8,9,10,11,12,
+783|belt_pad14|Belt Pad 14|3|0|12|0|0,1,2,3,4,5,6,7,8,9,10,11,12,
+784|belt_pad15|Belt Pad 15|3|0|12|0|0,1,2,3,4,5,6,7,8,9,10,11,12,
+785|belt_pad16|Belt Pad 16|3|0|12|0|0,1,2,3,4,5,6,7,8,9,10,11,12,
+786|belt_pad17|Belt Pad 17|3|0|12|0|0,1,2,3,4,5,6,7,8,9,10,11,12,
+787|belt_pad18|Belt Pad 18|3|0|12|0|0,1,2,3,4,5,6,7,8,9,10,11,12,
+788|belt_pad19|Belt Pad 19|3|0|12|0|0,1,2,3,4,5,6,7,8,9,10,11,12,
+789|belt_pad20|Belt Pad 20|3|0|12|0|0,1,2,3,4,5,6,7,8,9,10,11,12,
+790|belt_drop1|Falling Pad 1|3|0|5|0|0,1,2,3,4,5,
+791|belt_drop2|Falling Pad 2|3|0|5|0|0,1,2,3,4,5,
+792|belt_drop3|Falling Pad 3|3|0|5|0|0,1,2,3,4,5,
+793|belt_drop4|Falling Pad 4|3|0|5|0|0,1,2,3,4,5,
+794|belt_pile1|Pile Pad 1|3|0|6|0|0,1,2,3,4,5,6,
+795|belt_pile2|Pile Pad 2|3|0|6|0|0,1,2,3,4,5,6,
+796|belt_pile3|Pile Pad 3|3|0|6|0|0,1,2,3,4,5,6,
+797|belt_pile4|Pile Pad 4|3|0|6|0|0,1,2,3,4,5,6,
+798|belt_pile5|Pile Pad 5|3|0|6|0|0,1,2,3,4,5,6,
+799|belt_pile6|Pile Pad 6|3|0|6|0|0,1,2,3,4,5,6,
+800|belt_pile7|Pile Pad 7|3|0|6|0|0,1,2,3,4,5,6,
+801|belt_pile8|Pile Pad 8|3|0|6|0|0,1,2,3,4,5,6,
+802|belt_pile9|Pile Pad 9|3|0|6|0|0,1,2,3,4,5,6,
+803|belt_pile10|Pile Pad 10|3|0|6|0|0,1,2,3,4,5,6,
+804|belt_pile11|Pile Pad 11|3|0|6|0|0,1,2,3,4,5,6,
+805|belt_pile12|Pile Pad 12|3|0|6|0|0,1,2,3,4,5,6,
+806|belt_pile13|Pile Pad 13|3|0|6|0|0,1,2,3,4,5,6,
+807|belt_pile14|Pile Pad 14|3|0|6|0|0,1,2,3,4,5,6,
+808|belt_pile15|Pile Pad 15|3|0|6|0|0,1,2,3,4,5,6,
+809|belt_pile16|Pile Pad 16|3|0|6|0|0,1,2,3,4,5,6,
+810|belt_pile17|Pile Pad 17|3|0|6|0|0,1,2,3,4,5,6,
+811|belt_pile18|Pile Pad 18|3|0|6|0|0,1,2,3,4,5,6,
+812|belt_life1|Drums Left|1|0|12|0|
+813|belt_life2|Bass Left|1|0|12|0|
+814|belt_life3|Chords Left|1|0|12|0|
+815|belt_life4|Melody Left|1|0|12|0|
+816|belt_party|Full Band|1|0|1|0|
+817|belt_misses|Misses|1|0|4|0|
+818|belt_combo|Combo|1|0|3|0|
+819|belt_right1|Right Pad 1|3|0|6|0|0,1,2,3,4,5,6,
+820|belt_right2|Right Pad 2|3|0|6|0|0,1,2,3,4,5,6,
+821|belt_right3|Right Pad 3|3|0|6|0|0,1,2,3,4,5,6,
+822|belt_right4|Right Pad 4|3|0|6|0|0,1,2,3,4,5,6,
+823|belt_right5|Right Pad 5|3|0|6|0|0,1,2,3,4,5,6,
+824|belt_right6|Right Pad 6|3|0|6|0|0,1,2,3,4,5,6,
+825|belt_right7|Right Pad 7|3|0|6|0|0,1,2,3,4,5,6,
+826|belt_right8|Right Pad 8|3|0|6|0|0,1,2,3,4,5,6,
+827|belt_right9|Right Pad 9|3|0|6|0|0,1,2,3,4,5,6,
+828|belt_next|Next Pad|1|0|5|0|
+829|belt_gears|Gears|1|0|23|0|
+830|belt_lamps|Lamps|1|0|4|0|
+831|belt_wheel1|Wheel 1|1|0|18|0|
+832|belt_wheel2|Wheel 2|1|0|18|0|
+833|belt_wheel3|Wheel 3|1|0|18|0|
+834|belt_wheel4|Wheel 4|1|0|18|0|
+835|breakout_field|Background|3|0|7|0|Level 1,Level 2,Level 3,Level 4,Level 5,Level 6,Level 7,Level 8,
+836|breakout_laser|Laser|3|0|1|0|Off,On,
+837|breakout_shown|Extra Shown|1|0|7|0|
+838|breakout_laserx|Laser X|0|0|1|1|
+839|breakout_lasery|Laser Y|0|0|1|0.9|
+840|breakout_shot1x|Beam 1 X|0|0|1|1|
+841|breakout_shot1y1|Beam 1 Y1|0|0|1|0.9|
+842|breakout_shot1y2|Beam 1 Y2|0|0|1|0.9|
+843|breakout_shot1a|Beam 1 Upper|3|0|1|0|Off,On,
+844|breakout_shot1b|Beam 1 Lower|3|0|1|0|Off,On,
+845|breakout_shot2x|Beam 2 X|0|0|1|1|
+846|breakout_shot2y1|Beam 2 Y1|0|0|1|0.9|
+847|breakout_shot2y2|Beam 2 Y2|0|0|1|0.9|
+848|breakout_shot2a|Beam 2 Upper|3|0|1|0|Off,On,
+849|breakout_shot2b|Beam 2 Lower|3|0|1|0|Off,On,
+850|breakout_shot3x|Beam 3 X|0|0|1|1|
+851|breakout_shot3y1|Beam 3 Y1|0|0|1|0.9|
+852|breakout_shot3y2|Beam 3 Y2|0|0|1|0.9|
+853|breakout_shot3a|Beam 3 Upper|3|0|1|0|Off,On,
+854|breakout_shot3b|Beam 3 Lower|3|0|1|0|Off,On,
+855|pong_dot1x|Scope Tennis Dot 1 X|0|0|1|0.5|
+856|pong_dot1y|Scope Tennis Dot 1 Y|0|0|1|0.5|
+857|pong_dot2x|Scope Tennis Dot 2 X|0|0|1|0.5|
+858|pong_dot2y|Scope Tennis Dot 2 Y|0|0|1|0.5|
+859|pong_dot3x|Scope Tennis Dot 3 X|0|0|1|0.5|
+860|pong_dot3y|Scope Tennis Dot 3 Y|0|0|1|0.5|
+861|pong_dot4x|Scope Tennis Dot 4 X|0|0|1|0.5|
+862|pong_dot4y|Scope Tennis Dot 4 Y|0|0|1|0.5|
+863|pong_dot5x|Scope Tennis Dot 5 X|0|0|1|0.5|
+864|pong_dot5y|Scope Tennis Dot 5 Y|0|0|1|0.5|
+865|pong_trail|Scope Tennis Trail|3|0|1|0|Off,On,
+866|coast_digit1|Digit 1|1|0|10|0|
+867|coast_digit2|Digit 2|1|0|10|0|
+868|coast_digit3|Digit 3|1|0|10|0|
+869|coast_digit4|Digit 4|1|0|10|0|
+870|coast_digit5|Digit 5|1|0|10|0|
+871|coast_digit6|Digit 6|1|0|10|0|
+872|coast_digit7|Digit 7|1|0|10|0|
+873|coast_digit8|Digit 8|1|0|10|0|
+874|coast_digit9|Digit 9|1|0|10|0|
+875|coast_digit10|Digit 10|1|0|10|0|
+876|coast_digit11|Digit 11|1|0|10|0|
+877|coast_digit12|Digit 12|1|0|10|0|
+878|coast_digit13|Digit 13|1|0|10|0|
+879|coast_digit14|Digit 14|1|0|10|0|
+880|coast_digit15|Digit 15|1|0|10|0|
+881|coast_digit16|Digit 16|1|0|10|0|
+882|coast_digit17|Digit 17|1|0|10|0|
+883|coast_digit18|Digit 18|1|0|10|0|
+884|coast_digit19|Digit 19|1|0|10|0|
+885|help|Help|3|0|1|0|Off,On,
+886|help_ask|Help Ask|3|0|6|0|None,Scope Tennis,Break Beat Box,Coast Run,Beat Belt,Break Beat Box Duo,Pinball,
+887|help_seen|Help Seen|1|0|63|0|
+888|coast_finger|Road Finger|0|0|100|50|
+889|coast_rate|Road Pictures|3|0|3|1|20 / s,30 / s,40 / s,60 / s,
